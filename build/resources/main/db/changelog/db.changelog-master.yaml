@@ -5,3 +5,5 @@ databaseChangeLog:
       file: db/changelog/changes/02-add-created-at-column.yaml
   - include:
       file: db/changelog/changes/03-create-files-table.yaml   #files
+  - include:
+      file: db/changelog/changes/04-add-password-and-role-to-users.yaml

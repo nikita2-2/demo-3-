@@ -12,7 +12,7 @@ public interface FileMapper {
 
     FileResponseDto toDto(FileEntity entity);
 
-    // файл создаётся через конструктор
+
 
 
 }

@@ -11,9 +11,9 @@ import java.time.LocalDateTime;
 @EntityListeners(AuditingEntityListener.class)
 @Entity
 @Table(name = "users")
-@Data                    // Lombok: геттеры, сеттеры
-@NoArgsConstructor       // Lombok: конструктор без параметров
-@AllArgsConstructor      // Lombok: конструктор со всеми параметрами
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
 public class UserEntity {
 
     @Id
@@ -28,7 +28,13 @@ public class UserEntity {
 
     private Integer age;
 
-    @CreatedDate          // наша  настройка времени
+    @Column(nullable = false)
+    private String password;
+
+    @Column(nullable = false)
+    private String role;
+
+    @CreatedDate
     @Column(name = "created_at", updatable = false)
     private LocalDateTime createdAt;
 

@@ -10,7 +10,11 @@ public interface UserMapper {
 
     UserDto toDto(UserEntity userEntity);
 
+
+    @Mapping(target = "id", ignore = true)
     @Mapping(target = "createdAt", ignore = true)
+    @Mapping(target = "password", ignore = true)
+    @Mapping(target = "role", ignore = true)
 
     UserEntity toEntity(UserDto userDto);
 }
