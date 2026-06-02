@@ -12,13 +12,13 @@ import java.util.List;
 import java.util.stream.Collectors;
 
 @Service
-@RequiredArgsConstructor  // 👈 Lombok: создаст конструктор для всех final полей
+@RequiredArgsConstructor  // создаст конструктор для всех final полей
 public class UserServiceImpl implements UserService {
 
     private final UserRepository userRepository;
     private final UserMapper userMapper;
 
-    // 👇 РУЧНОЙ КОНСТРУКТОР УДАЛЯЕМ (Lombok сгенерирует сам)
+
 
     @Override
     public UserDto createUser(UserDto userDto) {

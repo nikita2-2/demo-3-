@@ -54,7 +54,7 @@ public class UserDto {
         this.age = age;
     }
 
-    // ========== toString (для удобного логирования) ==========
+
     @Override
     public String toString() {
         return "UserDto{" +

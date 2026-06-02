@@ -32,7 +32,7 @@ public class FileServiceImpl implements FileService {
     private final FileStorageConfig storageConfig;
 
 
-    // Lombok сгенерирует сам
+    // Lombok генерирует сам
 
     @Override
     public FileResponseDto uploadFile(Long userId, MultipartFile file, String description) {
